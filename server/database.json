@@ -1,0 +1,662 @@
+{
+  "users": [
+    {
+      "id": "1",
+      "name": "John Customer",
+      "email": "customer@example.com",
+      "password": "$2a$10$ZvYDzj.41WDYjjcM8vvKc.5EnHvxlp7S/y8lXcvk/jjOxPbr2YvGK",
+      "phone": "+1234567890",
+      "role": "customer",
+      "isActive": true,
+      "createdAt": "2026-02-25T14:14:26.361Z"
+    },
+    {
+      "id": "2",
+      "name": "Mike Driver",
+      "email": "driver@example.com",
+      "password": "$2a$10$8v6hq.tHybMntzW7X9A9KObYa3khFzi0NhPHl2ESf74YullvJGxpG",
+      "phone": "+1987654321",
+      "role": "driver",
+      "licenseNumber": "DL123456",
+      "vehicleType": "Truck",
+      "rating": 4.8,
+      "isAvailable": true,
+      "isActive": true,
+      "createdAt": "2026-02-25T14:14:26.496Z"
+    },
+    {
+      "id": "3",
+      "name": "Admin User",
+      "email": "admin@example.com",
+      "password": "$2a$10$JOL6D/sHqS8uVWrQK72LqOCMJkP73Ddp9EMYRpBQOMGx/7m0gRjwW",
+      "phone": "+1555555555",
+      "role": "admin",
+      "isActive": true,
+      "createdAt": "2026-02-25T14:14:26.635Z"
+    },
+    {
+      "id": "4",
+      "name": "Admin Two",
+      "email": "admin2@example.com",
+      "password": "$2a$10$JOL6D/sHqS8uVWrQK72LqOCMJkP73Ddp9EMYRpBQOMGx/7m0gRjwW",
+      "phone": "+1666666666",
+      "role": "admin",
+      "isActive": true,
+      "createdAt": "2026-02-26T12:00:00.000Z"
+    },
+    {
+      "id": "5",
+      "name": "Admin Three",
+      "email": "admin3@example.com",
+      "password": "$2a$10$JOL6D/sHqS8uVWrQK72LqOCMJkP73Ddp9EMYRpBQOMGx/7m0gRjwW",
+      "phone": "+1777777777",
+      "role": "admin",
+      "isActive": true,
+      "createdAt": "2026-02-26T12:00:01.000Z"
+    }
+  ],
+  "bookings": [
+    {
+      "id": "1772029669540",
+      "customerId": "1",
+      "vehicleType": "10-ton-truck",
+      "pickupLocation": "madurai",
+      "dropoffLocation": "erode",
+      "pickupDate": "2026-02-12T00:00:00.000Z",
+      "returnDate": "2026-02-26T00:00:00.000Z",
+      "bookingType": "immediate",
+      "specialRequirements": "",
+      "estimatedPrice": 330,
+      "paymentMethod": "cash",
+      "status": "completed",
+      "createdAt": "2026-02-25T14:27:49.540Z",
+      "driverId": "2",
+      "otp": "4974",
+      "finalPrice": 330
+    },
+    {
+      "id": "1772038714257",
+      "customerId": "1",
+      "vehicleType": "10-ton",
+      "pickupLocation": "madurai",
+      "dropoffLocation": "erode",
+      "pickupDate": "2026-02-20T00:00:00.000Z",
+      "returnDate": "2026-02-21T00:00:00.000Z",
+      "bookingType": "immediate",
+      "specialRequirements": [],
+      "estimatedPrice": 194,
+      "paymentMethod": "cash",
+      "status": "completed",
+      "createdAt": "2026-02-25T16:58:34.257Z",
+      "driverId": "2",
+      "otp": "5729",
+      "finalPrice": 194
+    },
+    {
+      "id": "1772043104341",
+      "customerId": "1",
+      "vehicleType": "10-ton",
+      "pickupLocation": "madurai",
+      "dropoffLocation": "erode",
+      "pickupDate": "2026-02-26T00:00:00.000Z",
+      "returnDate": null,
+      "bookingType": "immediate",
+      "specialRequirements": [],
+      "estimatedPrice": 212,
+      "paymentMethod": "cash",
+      "status": "accepted",
+      "createdAt": "2026-02-25T18:11:44.341Z",
+      "driverId": "2"
+    },
+    {
+      "id": "1772109457136",
+      "customerId": "1",
+      "vehicleType": "10-ton",
+      "pickupLocation": "madurai",
+      "dropoffLocation": "erode",
+      "pickupDate": "2026-02-26T00:00:00.000Z",
+      "returnDate": null,
+      "bookingType": "immediate",
+      "specialRequirements": [
+        "fragile"
+      ],
+      "estimatedPrice": 221,
+      "paymentMethod": "cash",
+      "status": "completed",
+      "createdAt": "2026-02-26T12:37:37.136Z",
+      "driverId": "2",
+      "otp": "5531",
+      "finalPrice": 221
+    },
+    {
+      "id": "1772109720882",
+      "customerId": "1",
+      "vehicleType": "10-ton",
+      "pickupLocation": "madurai",
+      "dropoffLocation": "erode",
+      "pickupDate": "2026-02-26T00:00:00.000Z",
+      "returnDate": null,
+      "bookingType": "immediate",
+      "specialRequirements": [],
+      "estimatedPrice": 239,
+      "paymentMethod": "cash",
+      "status": "accepted",
+      "createdAt": "2026-02-26T12:42:00.882Z",
+      "driverId": "2"
+    },
+    {
+      "id": "1772110038568",
+      "customerId": "1",
+      "vehicleType": "mini-truck",
+      "pickupLocation": "madurai",
+      "dropoffLocation": "erode",
+      "pickupDate": "2026-02-26T00:00:00.000Z",
+      "returnDate": null,
+      "bookingType": "immediate",
+      "specialRequirements": [
+        "refrigeration"
+      ],
+      "estimatedPrice": 146,
+      "paymentMethod": "cash",
+      "status": "pending",
+      "createdAt": "2026-02-26T12:47:18.568Z"
+    },
+    {
+      "id": "1772110834640",
+      "customerId": "1",
+      "vehicleType": "10-ton",
+      "pickupLocation": "madurai",
+      "dropoffLocation": "erode",
+      "pickupDate": "2026-02-26T00:00:00.000Z",
+      "returnDate": null,
+      "bookingType": "immediate",
+      "specialRequirements": [],
+      "estimatedPrice": 194,
+      "paymentMethod": "cash",
+      "status": "completed",
+      "createdAt": "2026-02-26T13:00:34.640Z",
+      "driverId": "2",
+      "otp": "1243",
+      "finalPrice": 194
+    },
+    {
+      "id": "1772112244457",
+      "customerId": "1",
+      "vehicleType": "10-ton",
+      "pickupLocation": "Downtown North",
+      "dropoffLocation": "Industrial Park",
+      "pickupDate": "2026-03-01T00:00:00.000Z",
+      "returnDate": null,
+      "bookingType": "immediate",
+      "specialRequirements": [],
+      "estimatedPrice": 276,
+      "paymentMethod": "cash",
+      "status": "completed",
+      "createdAt": "2026-02-26T13:24:04.457Z",
+      "driverId": "2",
+      "otp": "1709",
+      "finalPrice": 276
+    },
+    {
+      "id": "1772121835494",
+      "customerId": "1",
+      "vehicleType": "10-ton",
+      "pickupLocation": "madurai",
+      "dropoffLocation": "erode",
+      "pickupDate": "2026-02-26T00:00:00.000Z",
+      "returnDate": null,
+      "bookingType": "immediate",
+      "specialRequirements": [],
+      "estimatedPrice": 212,
+      "paymentMethod": "cash",
+      "status": "pending",
+      "createdAt": "2026-02-26T16:03:55.494Z"
+    },
+    {
+      "id": "1772877887458",
+      "customerId": "1",
+      "vehicleType": "10-ton",
+      "pickupLocation": "erode",
+      "dropoffLocation": "salem",
+      "pickupDate": "2026-03-13T00:00:00.000Z",
+      "returnDate": null,
+      "bookingType": "immediate",
+      "specialRequirements": [],
+      "estimatedPrice": 194,
+      "paymentMethod": "cash",
+      "status": "accepted",
+      "createdAt": "2026-03-07T10:04:47.458Z",
+      "driverId": "2"
+    }
+  ],
+  "payments": [],
+  "disputes": [],
+  "maintenanceLogs": [],
+  "messages": [
+    {
+      "id": "1772110858957",
+      "bookingId": "1772029669540",
+      "senderId": "system",
+      "senderRole": "system",
+      "text": "✅ Mike Driver has accepted your booking! You can now chat directly with your driver.",
+      "timestamp": "2026-02-26T13:00:58.957Z"
+    },
+    {
+      "id": "1772110860411",
+      "bookingId": "1772038714257",
+      "senderId": "system",
+      "senderRole": "system",
+      "text": "✅ Mike Driver has accepted your booking! You can now chat directly with your driver.",
+      "timestamp": "2026-02-26T13:01:00.411Z"
+    },
+    {
+      "id": "1772110862277",
+      "bookingId": "1772109457136",
+      "senderId": "system",
+      "senderRole": "system",
+      "text": "✅ Mike Driver has accepted your booking! You can now chat directly with your driver.",
+      "timestamp": "2026-02-26T13:01:02.277Z"
+    },
+    {
+      "id": "1772110864864",
+      "bookingId": "1772029669540",
+      "senderId": "system",
+      "senderRole": "system",
+      "text": "🚀 Trip is starting! Your OTP to confirm pickup is: **4974** — Share this with your driver to verify.",
+      "timestamp": "2026-02-26T13:01:04.864Z"
+    },
+    {
+      "id": "1772110864865",
+      "bookingId": "1772029669540",
+      "senderId": "system",
+      "senderRole": "system",
+      "text": "🔐 Driver: Please ask the customer for their OTP and enter it to confirm trip start.",
+      "timestamp": "2026-02-26T13:01:04.865Z"
+    },
+    {
+      "id": "1772110905899",
+      "bookingId": "1772038714257",
+      "senderId": "system",
+      "senderRole": "system",
+      "text": "🚀 Trip is starting! Your OTP to confirm pickup is: **5729** — Share this with your driver to verify.",
+      "timestamp": "2026-02-26T13:01:45.899Z"
+    },
+    {
+      "id": "1772110905903",
+      "bookingId": "1772038714257",
+      "senderId": "system",
+      "senderRole": "system",
+      "text": "🔐 Driver: Please ask the customer for their OTP and enter it to confirm trip start.",
+      "timestamp": "2026-02-26T13:01:45.904Z"
+    },
+    {
+      "id": "1772110909268",
+      "bookingId": "1772109457136",
+      "senderId": "system",
+      "senderRole": "system",
+      "text": "🚀 Trip is starting! Your OTP to confirm pickup is: **5531** — Share this with your driver to verify.",
+      "timestamp": "2026-02-26T13:01:49.268Z"
+    },
+    {
+      "id": "1772110909270",
+      "bookingId": "1772109457136",
+      "senderId": "system",
+      "senderRole": "system",
+      "text": "🔐 Driver: Please ask the customer for their OTP and enter it to confirm trip start.",
+      "timestamp": "2026-02-26T13:01:49.270Z"
+    },
+    {
+      "id": "1772110913794",
+      "bookingId": "1772109457136",
+      "senderId": "system",
+      "senderRole": "system",
+      "text": "🏁 Trip completed! Thank you for choosing VehicleHub. Total fare: $221. Please rate your experience.",
+      "timestamp": "2026-02-26T13:01:53.794Z"
+    },
+    {
+      "id": "1772110913795",
+      "bookingId": "1772109457136",
+      "senderId": "system",
+      "senderRole": "system",
+      "text": "⭐ Don't forget to rate your driver! Your feedback helps improve our service.",
+      "timestamp": "2026-02-26T13:01:53.795Z"
+    },
+    {
+      "id": "1772110921209",
+      "bookingId": "1772038714257",
+      "senderId": "system",
+      "senderRole": "system",
+      "text": "🏁 Trip completed! Thank you for choosing VehicleHub. Total fare: $194. Please rate your experience.",
+      "timestamp": "2026-02-26T13:02:01.209Z"
+    },
+    {
+      "id": "1772110921210",
+      "bookingId": "1772038714257",
+      "senderId": "system",
+      "senderRole": "system",
+      "text": "⭐ Don't forget to rate your driver! Your feedback helps improve our service.",
+      "timestamp": "2026-02-26T13:02:01.210Z"
+    },
+    {
+      "id": "1772110923362",
+      "bookingId": "1772029669540",
+      "senderId": "system",
+      "senderRole": "system",
+      "text": "🏁 Trip completed! Thank you for choosing VehicleHub. Total fare: $330. Please rate your experience.",
+      "timestamp": "2026-02-26T13:02:03.362Z"
+    },
+    {
+      "id": "1772110923363",
+      "bookingId": "1772029669540",
+      "senderId": "system",
+      "senderRole": "system",
+      "text": "⭐ Don't forget to rate your driver! Your feedback helps improve our service.",
+      "timestamp": "2026-02-26T13:02:03.363Z"
+    },
+    {
+      "id": "1772110925269",
+      "bookingId": "1772110834640",
+      "senderId": "system",
+      "senderRole": "system",
+      "text": "✅ Mike Driver has accepted your booking! You can now chat directly with your driver.",
+      "timestamp": "2026-02-26T13:02:05.269Z"
+    },
+    {
+      "id": "1772111016555",
+      "bookingId": "1772110834640",
+      "senderId": "system",
+      "senderRole": "system",
+      "text": "🚀 Trip is starting! Your OTP to confirm pickup is: **1243** — Share this with your driver to verify.",
+      "timestamp": "2026-02-26T13:03:36.555Z"
+    },
+    {
+      "id": "1772111016556",
+      "bookingId": "1772110834640",
+      "senderId": "system",
+      "senderRole": "system",
+      "text": "🔐 Driver: Please ask the customer for their OTP and enter it to confirm trip start.",
+      "timestamp": "2026-02-26T13:03:36.556Z"
+    },
+    {
+      "id": "1772111161630",
+      "bookingId": "1772110834640",
+      "senderId": "system",
+      "senderRole": "system",
+      "text": "🏁 Trip completed! Thank you for choosing VehicleHub. Total fare: $194. Please rate your experience.",
+      "timestamp": "2026-02-26T13:06:01.630Z"
+    },
+    {
+      "id": "1772111161631",
+      "bookingId": "1772110834640",
+      "senderId": "system",
+      "senderRole": "system",
+      "text": "⭐ Don't forget to rate your driver! Your feedback helps improve our service.",
+      "timestamp": "2026-02-26T13:06:01.631Z"
+    },
+    {
+      "id": "1772113710351",
+      "bookingId": "1772112244457",
+      "senderId": "system",
+      "senderRole": "system",
+      "text": "✅ Mike Driver has accepted your booking! You can now chat directly with your driver.",
+      "timestamp": "2026-02-26T13:48:30.351Z"
+    },
+    {
+      "id": "1772113973502",
+      "bookingId": "live-demo",
+      "senderId": "1",
+      "senderRole": "customer",
+      "text": "hi",
+      "timestamp": "2026-02-26T13:52:53.502Z"
+    },
+    {
+      "id": "1772114002636",
+      "bookingId": "1772029669540",
+      "senderId": "1",
+      "senderRole": "customer",
+      "text": "hi",
+      "timestamp": "2026-02-26T13:53:22.636Z"
+    },
+    {
+      "id": "1772121851603",
+      "bookingId": "1772043104341",
+      "senderId": "system",
+      "senderRole": "system",
+      "text": "✅ Mike Driver has accepted your booking! You can now chat directly with your driver.",
+      "timestamp": "2026-02-26T16:04:11.603Z"
+    },
+    {
+      "id": "1772121854612",
+      "bookingId": "1772112244457",
+      "senderId": "system",
+      "senderRole": "system",
+      "text": "🚀 Trip is starting! Your OTP to confirm pickup is: **1709** — Share this with your driver to verify.",
+      "timestamp": "2026-02-26T16:04:14.612Z"
+    },
+    {
+      "id": "1772121854614",
+      "bookingId": "1772112244457",
+      "senderId": "system",
+      "senderRole": "system",
+      "text": "🔐 Driver: Please ask the customer for their OTP and enter it to confirm trip start.",
+      "timestamp": "2026-02-26T16:04:14.614Z"
+    },
+    {
+      "id": "1772121861464",
+      "bookingId": "1772112244457",
+      "senderId": "system",
+      "senderRole": "system",
+      "text": "🏁 Trip completed! Thank you for choosing VehicleHub. Total fare: $276. Please rate your experience.",
+      "timestamp": "2026-02-26T16:04:21.464Z"
+    },
+    {
+      "id": "1772121861467",
+      "bookingId": "1772112244457",
+      "senderId": "system",
+      "senderRole": "system",
+      "text": "⭐ Don't forget to rate your driver! Your feedback helps improve our service.",
+      "timestamp": "2026-02-26T16:04:21.467Z"
+    },
+    {
+      "id": "1772877945537",
+      "bookingId": "1772109720882",
+      "senderId": "system",
+      "senderRole": "system",
+      "text": "✅ Mike Driver has accepted your booking! You can now chat directly with your driver.",
+      "timestamp": "2026-03-07T10:05:45.537Z"
+    },
+    {
+      "id": "1772877955446",
+      "bookingId": "1772877887458",
+      "senderId": "system",
+      "senderRole": "system",
+      "text": "✅ Mike Driver has accepted your booking! You can now chat directly with your driver.",
+      "timestamp": "2026-03-07T10:05:55.446Z"
+    },
+    {
+      "id": "1772879136998",
+      "bookingId": "1772877887458",
+      "senderId": "1",
+      "senderRole": "customer",
+      "text": "jl",
+      "timestamp": "2026-03-07T10:25:36.998Z"
+    }
+  ],
+  "activities": [
+    {
+      "id": "1772110834642",
+      "type": "booking",
+      "message": "New booking #1772110834640 created",
+      "userId": null,
+      "timestamp": "2026-02-26T13:00:34.642Z"
+    },
+    {
+      "id": "1772110858958",
+      "type": "notification",
+      "message": "SMS tracking link sent to Customer for booking #1772029669540",
+      "userId": null,
+      "timestamp": "2026-02-26T13:00:58.958Z"
+    },
+    {
+      "id": "1772110860412",
+      "type": "notification",
+      "message": "SMS tracking link sent to Customer for booking #1772038714257",
+      "userId": null,
+      "timestamp": "2026-02-26T13:01:00.412Z"
+    },
+    {
+      "id": "1772110862279",
+      "type": "notification",
+      "message": "SMS tracking link sent to Customer for booking #1772109457136",
+      "userId": null,
+      "timestamp": "2026-02-26T13:01:02.279Z"
+    },
+    {
+      "id": "1772110864866",
+      "type": "trip",
+      "message": "Trip started for booking #1772029669540 — OTP generated",
+      "userId": null,
+      "timestamp": "2026-02-26T13:01:04.866Z"
+    },
+    {
+      "id": "1772110905909",
+      "type": "trip",
+      "message": "Trip started for booking #1772038714257 — OTP generated",
+      "userId": null,
+      "timestamp": "2026-02-26T13:01:45.909Z"
+    },
+    {
+      "id": "1772110909271",
+      "type": "trip",
+      "message": "Trip started for booking #1772109457136 — OTP generated",
+      "userId": null,
+      "timestamp": "2026-02-26T13:01:49.271Z"
+    },
+    {
+      "id": "1772110913797",
+      "type": "trip",
+      "message": "Trip completed for booking #1772109457136",
+      "userId": null,
+      "timestamp": "2026-02-26T13:01:53.797Z"
+    },
+    {
+      "id": "1772110921211",
+      "type": "trip",
+      "message": "Trip completed for booking #1772038714257",
+      "userId": null,
+      "timestamp": "2026-02-26T13:02:01.211Z"
+    },
+    {
+      "id": "1772110923365",
+      "type": "trip",
+      "message": "Trip completed for booking #1772029669540",
+      "userId": null,
+      "timestamp": "2026-02-26T13:02:03.365Z"
+    },
+    {
+      "id": "1772110925270",
+      "type": "notification",
+      "message": "SMS tracking link sent to Customer for booking #1772110834640",
+      "userId": null,
+      "timestamp": "2026-02-26T13:02:05.270Z"
+    },
+    {
+      "id": "1772111016557",
+      "type": "trip",
+      "message": "Trip started for booking #1772110834640 — OTP generated",
+      "userId": null,
+      "timestamp": "2026-02-26T13:03:36.557Z"
+    },
+    {
+      "id": "1772111161633",
+      "type": "trip",
+      "message": "Trip completed for booking #1772110834640",
+      "userId": null,
+      "timestamp": "2026-02-26T13:06:01.633Z"
+    },
+    {
+      "id": "1772112244459",
+      "type": "booking",
+      "message": "New booking #1772112244457 created",
+      "userId": null,
+      "timestamp": "2026-02-26T13:24:04.459Z"
+    },
+    {
+      "id": "1772113710355",
+      "type": "notification",
+      "message": "SMS tracking link sent to Customer for booking #1772112244457",
+      "userId": null,
+      "timestamp": "2026-02-26T13:48:30.355Z"
+    },
+    {
+      "id": "1772113973505",
+      "type": "chat",
+      "message": "New message in booking #live-demo from customer",
+      "userId": null,
+      "timestamp": "2026-02-26T13:52:53.505Z"
+    },
+    {
+      "id": "1772114002642",
+      "type": "chat",
+      "message": "New message in booking #1772029669540 from customer",
+      "userId": null,
+      "timestamp": "2026-02-26T13:53:22.642Z"
+    },
+    {
+      "id": "1772121835497",
+      "type": "booking",
+      "message": "New booking #1772121835494 created",
+      "userId": null,
+      "timestamp": "2026-02-26T16:03:55.497Z"
+    },
+    {
+      "id": "1772121851606",
+      "type": "notification",
+      "message": "SMS tracking link sent to Customer for booking #1772043104341",
+      "userId": null,
+      "timestamp": "2026-02-26T16:04:11.606Z"
+    },
+    {
+      "id": "1772121854615",
+      "type": "trip",
+      "message": "Trip started for booking #1772112244457 — OTP generated",
+      "userId": null,
+      "timestamp": "2026-02-26T16:04:14.615Z"
+    },
+    {
+      "id": "1772121861469",
+      "type": "trip",
+      "message": "Trip completed for booking #1772112244457",
+      "userId": null,
+      "timestamp": "2026-02-26T16:04:21.469Z"
+    },
+    {
+      "id": "1772877887462",
+      "type": "booking",
+      "message": "New booking #1772877887458 created",
+      "userId": null,
+      "timestamp": "2026-03-07T10:04:47.462Z"
+    },
+    {
+      "id": "1772877945538",
+      "type": "notification",
+      "message": "SMS tracking link sent to Customer for booking #1772109720882",
+      "userId": null,
+      "timestamp": "2026-03-07T10:05:45.539Z"
+    },
+    {
+      "id": "1772877955448",
+      "type": "notification",
+      "message": "SMS tracking link sent to Customer for booking #1772877887458",
+      "userId": null,
+      "timestamp": "2026-03-07T10:05:55.448Z"
+    },
+    {
+      "id": "1772879137000",
+      "type": "chat",
+      "message": "New message in booking #1772877887458 from customer",
+      "userId": null,
+      "timestamp": "2026-03-07T10:25:37.000Z"
+    }
+  ]
+}

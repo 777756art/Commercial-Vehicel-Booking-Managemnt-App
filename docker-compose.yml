@@ -1,0 +1,38 @@
+version: '3.8'
+
+services:
+  mongodb:
+    image: mongo:6.0
+    container_name: vehiclehub-mongodb
+    ports:
+      - "27017:27017"
+    environment:
+      MONGO_INITDB_DATABASE: vehiclehub
+    volumes:
+      - mongodb_data:/data/db
+    networks:
+      - vehiclehub-network
+
+  backend:
+    build:
+      context: .
+      dockerfile: Dockerfile.backend
+    container_name: vehiclehub-backend
+    ports:
+      - "5000:5000"
+    environment:
+      PORT: 5000
+      MONGODB_URI: mongodb://mongodb:27017/vehiclehub
+      JWT_SECRET: your_jwt_secret_key_here
+      NODE_ENV: production
+    depends_on:
+      - mongodb
+    networks:
+      - vehiclehub-network
+
+volumes:
+  mongodb_data:
+
+networks:
+  vehiclehub-network:
+    driver: bridge
